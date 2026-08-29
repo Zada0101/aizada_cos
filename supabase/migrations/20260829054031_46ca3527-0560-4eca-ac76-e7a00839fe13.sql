@@ -1,0 +1,1 @@
+DELETE FROM public.bookings WHERE name IN ('Тест desktop','Тест mobile','Тест Клиент','Тест');
